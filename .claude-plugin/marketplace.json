@@ -1,8 +1,7 @@
 {
   "name": "artifactors",
   "owner": {
-    "name": "Artifactors",
-    "url": "https://artifactors.com"
+    "name": "Artifactors"
   },
   "metadata": {
     "description": "Official plugins from Artifactors, makers of Artifactors Brain."

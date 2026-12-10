@@ -61,4 +61,4 @@ End with three short tips:
 - Ask questions about the company; answers come from the Brain with the note as the source.
 - Ask for the latest notes to see what colleagues added.
 
-Help and documentation: https://brain.artifactors.com/docs. Questions: hello@artifactors.com.
+For help, point the user to the documentation and contact details on the plugin's listing page.
