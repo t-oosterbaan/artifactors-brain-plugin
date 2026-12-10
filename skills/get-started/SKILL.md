@@ -26,7 +26,7 @@ The new Brain is a free 30-day trial with up to 100 notes, with the spaces Compa
 
 Call `list_spaces` to check the connection.
 
-- If the app asks the user to connect or sign in: explain that they sign in once with their email address and the temporary password from the email, and then choose their own password. On claude.ai and in Cowork they connect the Artifactors Brain connector from the plugin's Connectors tab.
+- If the app asks the user to connect or sign in: explain that they sign in once with their email address and the temporary password from the email, and then choose their own password. They connect the Artifactors Brain connector from the plugin's Connectors tab.
 - When the call works: check the `account` field in the result and confirm with the user that this is the right account and organisation. If it is not, stop and let the user connect the right account first.
 
 ## 3. Short interview
@@ -43,9 +43,9 @@ Let the user skip any question. Do not ask for passwords, financial account numb
 
 ## 4. First note
 
-Summarise the answers as one clear note with a title like "About <company>" and short sections per topic. Show the summary and ask if it is correct. Only after the user agrees, save it with `create_note`.
+Summarise the answers as one clear note titled "About" followed by the company name, with short sections per topic. Show the summary and ask if it is correct. Only after the user agrees, save it with `create_note`.
 
-Then show what the Brain can do now: call `search` with a question about the company, for example "what does <company> do", and answer from the result, naming the note title as the source.
+Then show what the Brain can do now: call `search` with a question about the company, for example "what does" followed by the company name, and answer from the result, naming the note title as the source.
 
 Tell the user where the note was saved (account, organisation and space). New notes are filed into the right space automatically within a minute.
 
@@ -57,7 +57,7 @@ Ask if the user wants to invite colleagues. If yes, per colleague ask for the em
 
 End with three short tips:
 
-- Say "remember that ..." or "save this in my Brain" to add knowledge.
+- Say "remember that" or "save this in my Brain" to add knowledge.
 - Ask questions about the company; answers come from the Brain with the note as the source.
 - Ask for the latest notes to see what colleagues added.
 
